@@ -486,6 +486,54 @@
   "testo": "Avete visto? Alzate gli occhi al cielo... qui da noi nevica davvero! Fiocchi bianchi che scendono dall'alto, proprio sopra la pista. Pattinare sotto la neve è una magia: tutti sul ghiaccio!"
  },
  {
+  "id": "fuori_ciambella",
+  "file": "fuori_ciambella.mp3",
+  "categoria": "fuori_onda",
+  "testo": "Attenzione, attenzione! Avviso per il cognato, detto l'uomo ciambella: basta mangiare ciambelle! Chiudi, che andiamo a casa... hai rotto i coglioni!"
+ },
+ {
+  "id": "fuori_sborrarvi",
+  "file": "fuori_sborrarvi.mp3",
+  "categoria": "fuori_onda",
+  "testo": "La pista è chiusa! Andate a sborrarvi in bocca: io voglio andare a casa!"
+ },
+ {
+  "id": "fuori_figli",
+  "file": "fuori_figli.mp3",
+  "categoria": "fuori_onda",
+  "testo": "Avviso a tutti i figli di puttana: fuori dai coglioni, che chiudiamo! Grazie!"
+ },
+ {
+  "id": "fuori_elemosina",
+  "file": "fuori_elemosina.mp3",
+  "categoria": "fuori_onda",
+  "testo": "Non siamo ricchi, ma l'elemosina non la vogliamo! La pista chiude, andiamo a casa. Io vado, basta!"
+ },
+ {
+  "id": "fuori_direzione",
+  "file": "fuori_direzione.mp3",
+  "categoria": "fuori_onda",
+  "testo": "Gentili clienti, la direzione vi ringrazia per la visita... e vi prega di non rompere più il cazzo. Buonanotte!"
+ },
+ {
+  "id": "fuori_orsetti",
+  "file": "fuori_orsetti.mp3",
+  "categoria": "fuori_onda",
+  "testo": "Gli orsetti sono stanchi e vogliono andare a dormire. Anche io. Fuori dalle palle, grazie e arrivederci!"
+ },
+ {
+  "id": "fuori_ciambelle_finite",
+  "file": "fuori_ciambelle_finite.mp3",
+  "categoria": "fuori_onda",
+  "testo": "Annuncio per il cognato: hai finito le ciambelle? Bene. Allora spegni le luci e muovi il culo!"
+ },
+ {
+  "id": "fuori_ultimo_giro",
+  "file": "fuori_ultimo_giro.mp3",
+  "categoria": "fuori_onda",
+  "testo": "Ultimo giro di pista per chi ne ha ancora voglia. Per tutti gli altri: andate affanculo, si chiude!"
+ },
+ {
   "id": "jingle_richiamo",
   "file": "jingle_richiamo.mp3",
   "categoria": "jingle",
