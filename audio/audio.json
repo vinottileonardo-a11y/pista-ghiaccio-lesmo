@@ -414,7 +414,9 @@
   "id": "orari_pista",
   "file": "orari_pista.mp3",
   "categoria": "servizi",
-  "testo": "Ecco gli orari della pista! Dal lunedì al giovedì, dalle quindici alle ventuno. Il venerdì, dalle quindici alle ventitré. Il sabato, dalle dieci alle ventitré. La domenica, dalle dieci alle ventuno. La pista vi aspetta dal quattordici novembre al diciassette gennaio!"
+  "testo": "Ecco gli orari della pista! Dal lunedì al giovedì, dalle quindici alle ventuno. Il venerdì, dalle quindici alle ventitré. Il sabato, dalle dieci alle ventitré. La domenica, dalle dieci alle ventuno. La pista vi aspetta dal quattordici novembre al diciassette gennaio!",
+  "nonDal": "2026-12-23",
+  "nonAl": "2027-01-10"
  },
  {
   "id": "banco_golosita",
