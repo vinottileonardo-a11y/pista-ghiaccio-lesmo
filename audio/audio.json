@@ -474,6 +474,13 @@
   "testo": "Avete visto? Alzate gli occhi al cielo... qui da noi nevica davvero! Fiocchi bianchi che scendono dall'alto, proprio sopra la pista. Pattinare sotto la neve è una magia: tutti sul ghiaccio!"
  },
  {
+  "id": "orari_vacanze",
+  "file": "orari_vacanze.mp3",
+  "categoria": "servizi",
+  "testo": "Vi ricordiamo che dal ventitré dicembre al dieci gennaio la pista sarà aperta dalle dieci alle ventitré, orario continuato!",
+  "fino": "2027-01-10"
+ },
+ {
   "id": "fuori_ciambella",
   "file": "fuori_ciambella.mp3",
   "categoria": "fuori_onda",
