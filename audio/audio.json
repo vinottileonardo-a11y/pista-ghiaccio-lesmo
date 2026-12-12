@@ -483,6 +483,13 @@
   "fino": "2027-01-10"
  },
  {
+  "id": "grinch_oggi",
+  "file": "grinch_oggi.mp3",
+  "categoria": "servizi",
+  "testo": "Attenzione, attenzione bambini! Oggi sulla pista di Lesmo arriva un ospite davvero speciale... il Grinch! Tenete gli occhi ben aperti e state vicini a mamma e papà: dicono che voglia rubare il Natale... ma con tutti voi sul ghiaccio, non ce la farà mai!",
+  "fino": "2026-12-12"
+ },
+ {
   "id": "fuori_ciambella",
   "file": "fuori_ciambella.mp3",
   "categoria": "fuori_onda",
